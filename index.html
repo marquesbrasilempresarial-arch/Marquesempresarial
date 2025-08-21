@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marques Empresarial</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Reset básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+
+        header {
+            background-color: #1a1a1a;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #333;
+        }
+
+        nav a {
+            color: white;
+            padding: 15px 25px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #555;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        section h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: #1a1a1a;
+        }
+
+        section p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+
+        /* Home */
+        #home {
+            background: linear-gradient(to right, #4CAF50, #2E7D32);
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        #home h2 {
+            font-size: 3rem;
+        }
+
+        #home p {
+            font-size: 1.5rem;
+        }
+
+        /* Serviços e Produtos */
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 20px;
+            flex: 1 1 calc(33% - 40px);
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        /* Formulário de contacto */
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        form input, form textarea, form button {
+            padding: 10px;
+            font-size: 1rem;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        form button {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        form button:hover {
+            background-color: #388E3C;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1a1a1a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .socials a {
+            margin: 0 10px;
+            color: white;
+            text-decoration: none;
+            font-size: 1.5rem;
+            transition: 0.3s;
+        }
+
+        .socials a:hover {
+            color: #4CAF50;
+        }
+
+        @media(max-width: 768px){
+            .cards {
+                flex-direction: column;
+            }
+
+            .card {
+                flex: 1 1 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Marques Empresarial</h1>
+    <p>Marketing Digital & E-commerce</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#produtos">Produtos</a>
+    <a href="#contacto">Contactos</a>
+</nav>
+
+<!-- Home -->
+<section id="home">
+    <h2>Bem-vindo à Marques Empresarial</h2>
+    <p>Transformamos o seu negócio com Marketing Digital e E-commerce de alta performance.</p>
+</section>
+
+<!-- Sobre -->
+<section id="sobre">
+    <h2>Sobre Nós</h2>
+    <p>Na Marques Empresarial, temos como missão impulsionar negócios através de estratégias digitais inovadoras e soluções de e-commerce personalizadas. Trabalhamos com dedicação, criatividade e foco em resultados.</p>
+</section>
+
+<!-- Serviços -->
+<section id="servicos">
+    <h2>Serviços</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Marketing Digital</h3>
+            <p>Estratégias de SEO, publicidade online e gestão de redes sociais para aumentar a visibilidade da sua marca.</p>
+        </div>
+        <div class="card">
+            <h3>E-commerce</h3>
+            <p>Criação e otimização de lojas online, com foco em conversão e experiência do utilizador.</p>
+        </div>
+        <div class="card">
+            <h3>Consultoria</h3>
+            <p>Análise e recomendações estratégicas para alavancar resultados digitais de forma eficaz.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Produtos -->
+<section id="produtos">
+    <h2>Produtos</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Curso de Marketing Digital</h3>
+            <p>Aprenda técnicas avançadas de marketing digital para aplicar no seu negócio.</p>
+        </div>
+        <div class="card">
+            <h3>Template E-commerce</h3>
+            <p>Loja online pronta a usar, responsiva e otimizada para vendas.</p>
+        </div>
+        <div class="card">
+            <h3>Consultoria Personalizada</h3>
+            <p>Pacotes de consultoria sob medida para sua empresa crescer digitalmente.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contactos -->
+<section id="contacto">
+    <h2>Contacte-nos</h2>
+    <form id="contactForm">
+        <input type="text" placeholder="Nome" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Mensagem" rows="5" required></textarea>
+        <button type="submit">Enviar Mensagem</button>
+    </form>
+    <div class="socials" style="text-align:center; margin-top:20px;">
+        <a href="#" target="_blank">Facebook</a>
+        <a href="#" target="_blank">Instagram</a>
+        <a href="#" target="_blank">LinkedIn</a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Marques Empresarial</p>
+</footer>
+
+<script>
+    // Exemplo simples de submissão do formulário
+    const form = document.getElementById('contactForm');
+    form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        alert('Mensagem enviada! Entraremos em contacto em breve.');
+        form.reset();
+    });
+</script>
+
+</body>
+</html>
